@@ -1,6 +1,6 @@
 ---
-name: pump-wrapped-3d-hype
-description: Recreate the loud, colourful 3D-mascot "Wrapped / year in review" hype style (studied from Pump Wrapped 2026, Dec 2026). Use for recap, campaign, feature-drop or community hype videos with characters, bold colour slams and chunky 3D type.
+name: candy-crash
+description: "Candy Crash" style. Recreate the loud, colourful 3D-mascot "Wrapped / year in review" hype style (studied from Pump Wrapped 2026, Dec 2026). Use for recap, campaign, feature-drop or community hype videos with characters, bold colour slams and chunky 3D type.
 ---
 
 # 3D Wrapped Hype (ref: x.com/Pumpfun/status/2128237848507871626)
