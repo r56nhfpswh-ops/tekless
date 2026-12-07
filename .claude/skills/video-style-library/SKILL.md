@@ -1,6 +1,6 @@
 ---
 name: video-style-library
-description: Index of reference video styles the user has sent for future use. Read this FIRST whenever making any video, promo, teaser, intro, GIF or motion graphic, to pick or blend a saved style. Also use when the user sends a new reference video to "scan and memorize" - add it here.
+description: 'Index of reference video styles the user has sent for future use. Read this FIRST whenever making any video, promo, teaser, intro, GIF or motion graphic, to pick or blend a saved style. Also use when the user sends a new reference video to "scan and memorize" - add it here.'
 ---
 
 # Video Style Library

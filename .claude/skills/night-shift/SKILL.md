@@ -1,6 +1,6 @@
 ---
 name: night-shift
-description: Night Shift style. Recreate the dark, cinematic "kinetic text + live agent UI" explainer style (studied from the Opsec Workflows launch, Dec 2026). Use for dev-tool, security, AI-agent or infrastructure feature launches that explain a problem → solution in plain sentences over data-viz.
+description: 'Night Shift style. Recreate the dark, cinematic "kinetic text + live agent UI" explainer style (studied from the Opsec Workflows launch, Dec 2026). Use for dev-tool, security, AI-agent or infrastructure feature launches that explain a problem → solution in plain sentences over data-viz.'
 ---
 
 # Dark Kinetic Agents (ref: x.com/RunOpsec/status/2117369938172318114)
