@@ -1,6 +1,6 @@
 ---
-name: lime-pop
-description: 'Lime Pop style. Recreate the bright green + white kinetic-typography app promo with a calm female voiceover and iPhone mockups (studied from two Crumbs launch clips, 2026). Use for consumer fintech/rewards/app launch videos, friendly and minimal, word-synced text.'
+name: green-karaoke
+description: 'Green Karaoke style. Recreate the bright green + white kinetic-typography app promo with a calm female voiceover and iPhone mockups (studied from two Crumbs launch clips, 2026). Use for consumer fintech/rewards/app launch videos, friendly and minimal, word-synced text.'
 ---
 
 # Green Kinetic Voiceover (refs: x.com/crumbsfamily/status/2097474961191391550 [30s, 4K 30fps, VO] and /2097142187657937100 [10.7s, 1080x1080 24fps, music only])

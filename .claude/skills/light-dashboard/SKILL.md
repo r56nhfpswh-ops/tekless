@@ -1,6 +1,6 @@
 ---
-name: clean-glass
-description: 'Clean Glass style. Recreate the clean light-grey "product UI showcase" launch style (studied from the Next / usenextxyz launch clip, Dec 2026). Use for app/dashboard/screener/SaaS launch videos where real UI panels carry the story with big two-tone headlines, no voice.'
+name: light-dashboard
+description: 'Light Dashboard style. Recreate the clean light-grey "product UI showcase" launch style (studied from the Next / usenextxyz launch clip, Dec 2026). Use for app/dashboard/screener/SaaS launch videos where real UI panels carry the story with big two-tone headlines, no voice.'
 ---
 
 # Light SaaS UI Showcase (ref: x.com/usenextxyz/status/2129798956301398027)

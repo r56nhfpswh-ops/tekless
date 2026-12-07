@@ -16,12 +16,12 @@ The user sends reference videos to memorize. Each style gets its own skill folde
 ## Saved styles
 | Style skill | Source | One-line summary | Best for |
 |---|---|---|---|
-| `blue-static` (Blue Static) | D3gens/Degens launch post, Dec 2026 | Electric blue + white dithered background, real app UI operated by a cursor in one continuous camera move, toast, hard cut to blue logo card; beat only, cuts to silence at the end | Product/app demo teasers, trading apps |
-| `clean-glass` (Clean Glass) | Next (usenextxyz) launch | Light grey, two-tone black/grey headlines top-left, real white UI panels filling live, iridescent chevron logo, silent | SaaS/dashboard/screener launches |
-| `night-shift` (Night Shift) | Opsec Workflows | Near-black, word-by-word blur-in sentences as narration, red attackers vs green agents data-viz, lime CTA, ambient pulse music | Dev tools, security, AI agents, explainers |
-| `lime-pop` (Lime Pop) | Crumbs (2 clips) | Lime green/white hard cuts, karaoke word-synced kinetic type to calm female VO, iPhone mockups + notifications, icon assembles at end | Consumer apps, fintech, friendly promos |
-| `candy-crash` (Candy Crash) | Pump Wrapped 2026 | 3D mascots, colour slams every second, inflated 3D bubble title, "Your year in [pill]", card carousel, upbeat music | Hype, recaps, campaigns, community |
-| `mint-orbit` (Mint Orbit) | Pumpfun x Hyperliquid Perps | Dark green/mint, serif title, 3D coins on wireframe grid, giant "40X" numbers, cursor UI how-to, legal end | Trading/DeFi feature launches |
+| `blue-pixel-demo` (Blue Pixel Demo) | D3gens/Degens launch post, Dec 2026 | Electric blue + white dithered background, real app UI operated by a cursor in one continuous camera move, toast, hard cut to blue logo card; beat only, cuts to silence at the end | Product/app demo teasers, trading apps |
+| `light-dashboard` (Light Dashboard) | Next (usenextxyz) launch | Light grey, two-tone black/grey headlines top-left, real white UI panels filling live, iridescent chevron logo, silent | SaaS/dashboard/screener launches |
+| `dark-word-reveal` (Dark Word Reveal) | Opsec Workflows | Near-black, word-by-word blur-in sentences as narration, red attackers vs green agents data-viz, lime CTA, ambient pulse music | Dev tools, security, AI agents, explainers |
+| `green-karaoke` (Green Karaoke) | Crumbs (2 clips) | Lime green/white hard cuts, karaoke word-synced kinetic type to calm female VO, iPhone mockups + notifications, icon assembles at end | Consumer apps, fintech, friendly promos |
+| `3d-mascot-party` (3D Mascot Party) | Pump Wrapped 2026 | 3D mascots, colour slams every second, inflated 3D bubble title, "Your year in [pill]", card carousel, upbeat music | Hype, recaps, campaigns, community |
+| `3d-coin-grid` (3D Coin Grid) | Pumpfun x Hyperliquid Perps | Dark green/mint, serif title, 3D coins on wireframe grid, giant "40X" numbers, cursor UI how-to, legal end | Trading/DeFi feature launches |
 
 ## Adding a new reference
 1. Download (X: `api.fxtwitter.com/<user>/status/<id>` in the Higgsfield sandbox → video URL), probe fps/res/duration.
