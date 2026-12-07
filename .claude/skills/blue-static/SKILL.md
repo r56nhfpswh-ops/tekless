@@ -1,6 +1,6 @@
 ---
 name: blue-static
-description: "Blue Static" style. Recreate the "blue halftone + live product UI" promo style (studied from the D3gens/Degens launch clip, Dec 2026). Use when the user asks for a video "in the Degens/D3gens style", "blue dither style", "the blue halftone one", or a short product-demo teaser where a real app UI is operated on screen over a dithered background and ends on a logo card.
+description: Blue Static style. Recreate the "blue halftone + live product UI" promo style (studied from the D3gens/Degens launch clip, Dec 2026). Use when the user asks for a video "in the Degens/D3gens style", "blue dither style", "the blue halftone one", or a short product-demo teaser where a real app UI is operated on screen over a dithered background and ends on a logo card.
 ---
 
 # Blue Halftone UI Promo

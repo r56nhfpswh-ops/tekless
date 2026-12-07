@@ -1,6 +1,6 @@
 ---
 name: mint-orbit
-description: "Mint Orbit" style. Recreate the dark-green/mint 3D-coin feature launch style (studied from Pumpfun x Hyperliquid Perps launch, 2026). Use for trading/DeFi feature announcements: elegant serif title, 3D coins/objects orbiting on a perspective grid, huge numbers, short UI how-to, logo + legal end.
+description: Mint Orbit style. Recreate the dark-green/mint 3D-coin feature launch style (studied from Pumpfun x Hyperliquid Perps launch, 2026). Use for trading/DeFi feature announcements: elegant serif title, 3D coins/objects orbiting on a perspective grid, huge numbers, short UI how-to, logo + legal end.
 ---
 
 # Mint 3D Feature Launch (ref: x.com/Pumpfun/status/2115447518591103261)
